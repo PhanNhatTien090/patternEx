@@ -1,0 +1,14 @@
+.vscode/**
+.vscode-test/**
+out/tests/**
+src/**
+.gitignore
+.yarnrc
+yarn.lock
+.prettierrc
+**/*.map
+**/*.ts
+node_modules/**
+!node_modules/vscode/**
+!node_modules/@types/**
+*.vsix
